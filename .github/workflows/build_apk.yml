@@ -17,6 +17,8 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
 
+      - run: flutter create --platforms=android .
+
       - run: flutter pub get
 
       - run: flutter build apk --release
@@ -25,4 +27,3 @@ jobs:
         with:
           name: aswaq-nader-apk
           path: build/app/outputs/flutter-apk/app-release.apk
-          
